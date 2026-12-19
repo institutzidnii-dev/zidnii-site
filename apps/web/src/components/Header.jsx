@@ -26,7 +26,7 @@ const Header = () => {
         <div className="flex items-center justify-between h-24">
           <Link 
             to="/" 
-            className="flex items-center group hover:opacity-90 transition-opacity"
+            className="flex items-center min-w-0 shrink group hover:opacity-90 transition-opacity"
             style={{ gap: 'var(--header-logo-spacing)' }}
           >
             <img
@@ -36,7 +36,7 @@ const Header = () => {
               style={{ height: 'var(--header-logo-height)' }}
             />
             <span 
-              className="font-bold font-serif tracking-wide uppercase whitespace-nowrap"
+              className="hidden min-[440px]:inline font-bold font-serif tracking-wide uppercase whitespace-nowrap"
               style={{ 
                 fontSize: 'var(--header-text-size)',
                 color: 'hsl(var(--brand-gold))'
@@ -74,7 +74,7 @@ const Header = () => {
             </Link>
           </nav>
 
-          <div className="lg:hidden flex items-center gap-4">
+          <div className="lg:hidden flex items-center gap-1 sm:gap-4 shrink-0">
             <LanguageSwitcher />
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
