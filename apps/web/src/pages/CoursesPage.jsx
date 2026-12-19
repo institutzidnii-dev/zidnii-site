@@ -53,7 +53,7 @@ const CoursesPage = () => {
       <Helmet>
         <title>{t('coursespage_title')} - Institut ZIDNII</title>
         <meta name="description" content={t('meta_courses_desc')} />
-        <link rel="canonical" href="https://zidnii.com/courses" />
+        <link rel="canonical" href="https://zidnii.com/courses/" />
       </Helmet>
 
       <div className="min-h-screen flex flex-col">

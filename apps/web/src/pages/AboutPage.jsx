@@ -14,7 +14,7 @@ const AboutPage = () => {
       <Helmet>
         <title>{t('aboutpage_title')} - Institut ZIDNII</title>
         <meta name="description" content={t('aboutpage_mission_p1')} />
-        <link rel="canonical" href="https://zidnii.com/about" />
+        <link rel="canonical" href="https://zidnii.com/about/" />
       </Helmet>
 
       <div className="min-h-screen flex flex-col">

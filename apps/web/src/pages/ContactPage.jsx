@@ -23,7 +23,7 @@ const ContactPage = () => {
       <Helmet>
         <title>{t('contactpage_title')} - Institut ZIDNII</title>
         <meta name="description" content={t('contactpage_desc')} />
-        <link rel="canonical" href="https://zidnii.com/contact" />
+        <link rel="canonical" href="https://zidnii.com/contact/" />
       </Helmet>
 
       <div className="min-h-screen flex flex-col">

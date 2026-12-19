@@ -24,7 +24,7 @@ const RegisterPage = () => {
       <Helmet>
         <title>{`${t('registerpage_title')} - Institut ZIDNII`}</title>
         <meta name="description" content={t('registerpage_subtitle')} />
-        <link rel="canonical" href="https://zidnii.com/register" />
+        <link rel="canonical" href="https://zidnii.com/register/" />
       </Helmet>
 
       <div className="min-h-screen flex flex-col">
