@@ -19,8 +19,20 @@ jobs:
           curl -sSfL -o logo.png "https://horizons-cdn.hostinger.com/c71fb0c1-4eb3-4b9a-9fbb-2c99ac229a6d/307a21770dae2795d72f464794f1d6d1.png"
           curl -sSfL -o logo-large.png "https://horizons-cdn.hostinger.com/c71fb0c1-4eb3-4b9a-9fbb-2c99ac229a6d/zidnii-9-F09fp.png"
           curl -sSfL -o hero.jpg "https://images.unsplash.com/photo-1696697386326-687ee5e69bdd?w=1600&q=60&fm=jpg"
-          convert logo.png -fuzz 30% -trim +repage -bordercolor white -border 6% logo-trim.png
-          identify logo.png logo-trim.png logo-large.png hero.jpg
+          pip install --quiet pillow
+          python3 - <<'PY'
+          from PIL import Image, ImageChops
+          im = Image.open("logo.png").convert("RGB")
+          diff = ImageChops.difference(im, Image.new("RGB", im.size, (255, 255, 255))).convert("L").point(lambda v: 255 if v > 76 else 0)
+          box = diff.getbbox()
+          crop = im.crop(box)
+          pad = round(max(crop.size) * 0.06)
+          out = Image.new("RGB", (crop.width + 2 * pad, crop.height + 2 * pad), (255, 255, 255))
+          out.paste(crop, (pad, pad))
+          out.save("logo-trim.png", optimize=True)
+          print(im.size, "->", out.size)
+          PY
+          ls -la
       - name: Commit images
         run: |
           git config user.name "github-actions[bot]"
