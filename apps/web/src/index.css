@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 0 0% 0%;
+    
+    /* Gold #D4AF37 */
+    --primary: 43 65% 53%;
+    --primary-foreground: 0 0% 0%;
+    
+    /* Black */
+    --secondary: 0 0% 0%;
+    --secondary-foreground: 43 65% 53%;
+    
+    --accent: 43 65% 53%;
+    --accent-foreground: 0 0% 0%;
+    
+    --muted: 0 0% 90%;
+    --muted-foreground: 0 0% 40%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 0%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+    
+    --border: 0 0% 85%;
+    --input: 0 0% 85%;
+    --ring: 43 65% 53%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --radius: 0.75rem;
+
+    /* Brand Colors for Social */
+    --whatsapp: 142 71% 49%;
+    --telegram: 200 100% 40%;
+    --facebook: 220 90% 52%;
+    --youtube: 0 100% 50%;
+    --instagram: 340 75% 57%;
+
+    /* Header Branding Tokens - Mobile Default */
+    --brand-gold: 43 65% 53%;
+    --brand-dark: 0 0% 15%;
+    --header-logo-spacing: 0.5rem;
+    --header-logo-height: 3rem;
+    --header-text-size: 1.125rem;
+
+    /* Hero Background */
+    --hero-bg: 43 20% 96%; /* Soft warm off-white */
+  }
+  
+  /* Tablet */
+  @media (min-width: 768px) {
+    :root {
+      --header-logo-spacing: 0.75rem;
+      --header-logo-height: 3.5rem;
+      --header-text-size: 1.5rem;
+    }
+  }
+
+  /* Desktop */
+  @media (min-width: 1024px) {
+    :root {
+      --header-logo-spacing: 1rem;
+      --header-logo-height: 3.5rem;
+      --header-text-size: 1.75rem;
+    }
+  }
+  
+  .dark {
+    --background: 0 0% 5%;
+    --foreground: 0 0% 95%;
+    
+    --primary: 43 65% 53%;
+    --primary-foreground: 0 0% 0%;
+    
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 43 65% 53%;
+    
+    --accent: 43 65% 53%;
+    --accent-foreground: 0 0% 0%;
+    
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 60%;
+    
+    --card: 0 0% 8%;
+    --card-foreground: 0 0% 95%;
+    
+    --popover: 0 0% 8%;
+    --popover-foreground: 0 0% 95%;
+    
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 43 65% 53%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --whatsapp: 142 71% 49%;
+    --telegram: 200 100% 40%;
+    --facebook: 220 90% 52%;
+    --youtube: 0 100% 50%;
+    --instagram: 340 75% 57%;
+
+    --brand-dark: 0 0% 95%;
+    
+    --hero-bg: 0 0% 8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: "DM Sans", sans-serif;
+    overflow-x: clip;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Playfair Display", serif;
+    text-wrap: balance;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .bg-hero { background-color: hsl(var(--hero-bg)); }
+
+  .bg-whatsapp { background-color: hsl(var(--whatsapp)); }
+  .text-whatsapp { color: hsl(var(--whatsapp)); }
+  
+  .bg-telegram { background-color: hsl(var(--telegram)); }
+  .text-telegram { color: hsl(var(--telegram)); }
+  
+  .bg-facebook { background-color: hsl(var(--facebook)); }
+  .bg-youtube { background-color: hsl(var(--youtube)); }
+  .bg-instagram { background-color: hsl(var(--instagram)); }
+
+  .shadow-whatsapp { box-shadow: 0 4px 14px 0 hsla(var(--whatsapp) / 0.39); }
+  .shadow-telegram { box-shadow: 0 4px 14px 0 hsla(var(--telegram) / 0.39); }
+  .shadow-gold { box-shadow: 0 4px 20px -2px hsla(var(--primary) / 0.4); }
+
+  .animate-whatsapp-pulse {
+    animation: whatsapp-pulse 2s infinite;
+  }
+  .animate-telegram-pulse {
+    animation: telegram-pulse 2s infinite;
+    animation-delay: 1s;
+  }
+
+  .social-icon-hover {
+    @apply transition-all duration-300 hover:scale-110 hover:opacity-90 hover:shadow-gold;
+  }
+  
+  .heading-gold-underline {
+    @apply relative inline-block pb-3 mb-6;
+  }
+  .heading-gold-underline::after {
+    content: '';
+    @apply absolute bottom-0 left-1/4 right-1/4 h-1 bg-primary rounded-full;
+  }
+
+  /* Blog Styles */
+  .blog-card-hover {
+    @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-xl;
+  }
+  
+  .blog-prose {
+    @apply max-w-none text-foreground/80 leading-loose text-lg;
+  }
+  .blog-prose p {
+    @apply mb-6;
+  }
+  .blog-prose h2, .blog-prose h3 {
+    @apply font-serif text-foreground font-bold mt-10 mb-4;
+  }
+  .blog-prose h2 {
+    @apply text-3xl;
+  }
+  .blog-prose h3 {
+    @apply text-2xl;
+  }
+  .blog-prose ul, .blog-prose ol {
+    @apply mb-6 pl-6;
+  }
+  .blog-prose li {
+    @apply mb-2;
+  }
+  .blog-prose strong {
+    @apply font-bold text-foreground;
+  }
+}
+
+@keyframes whatsapp-pulse {
+  0% { box-shadow: 0 0 0 0 hsla(var(--whatsapp) / 0.7); }
+  70% { box-shadow: 0 0 0 15px hsla(var(--whatsapp) / 0); }
+  100% { box-shadow: 0 0 0 0 hsla(var(--whatsapp) / 0); }
+}
+
+@keyframes telegram-pulse {
+  0% { box-shadow: 0 0 0 0 hsla(var(--telegram) / 0.7); }
+  70% { box-shadow: 0 0 0 15px hsla(var(--telegram) / 0); }
+  100% { box-shadow: 0 0 0 0 hsla(var(--telegram) / 0); }
+}

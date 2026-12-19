@@ -1,0 +1,30 @@
+name: Import images (one-time)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and prepare images
+        run: |
+          set -e
+          mkdir -p apps/web/public/images
+          cd apps/web/public/images
+          curl -sSfL -o logo.png "https://horizons-cdn.hostinger.com/c71fb0c1-4eb3-4b9a-9fbb-2c99ac229a6d/307a21770dae2795d72f464794f1d6d1.png"
+          curl -sSfL -o logo-large.png "https://horizons-cdn.hostinger.com/c71fb0c1-4eb3-4b9a-9fbb-2c99ac229a6d/zidnii-9-F09fp.png"
+          curl -sSfL -o hero.jpg "https://images.unsplash.com/photo-1696697386326-687ee5e69bdd?w=1600&q=60&fm=jpg"
+          convert logo.png -fuzz 30% -trim +repage -bordercolor white -border 6% logo-trim.png
+          identify logo.png logo-trim.png logo-large.png hero.jpg
+      - name: Commit images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add apps/web/public/images
+          git commit -m "Add site images" || echo "Nothing to commit"
+          git push
