@@ -68,6 +68,16 @@ const HomePage = () => {
         <title>{t('meta_home_title')}</title>
         <meta name="description" content={t('meta_home_desc')} />
         <link rel="canonical" href="https://zidnii.com/" />
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          inLanguage: currentLanguage,
+          mainEntity: faqs.map((f) => ({
+            '@type': 'Question',
+            name: f.question,
+            acceptedAnswer: { '@type': 'Answer', text: f.answer },
+          })),
+        })}</script>
       </Helmet>
 
       <div className="min-h-screen flex flex-col">

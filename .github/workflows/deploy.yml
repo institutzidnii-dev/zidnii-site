@@ -26,13 +26,10 @@ jobs:
         env:
           NODE_ENV: production
         run: npx vite build --outDir ../../dist/site --emptyOutDir
-      - name: One HTML file per page (direct links answer 200) + 404 fallback
-        run: |
-          for page in courses about contact register privacy terms; do
-            mkdir -p "dist/site/$page"
-            cp dist/site/index.html "dist/site/$page/index.html"
-          done
-          cp dist/site/index.html dist/site/404.html
+      - name: Install Chromium for pre-rendering
+        run: npx playwright install --with-deps chromium
+      - name: Pre-render every page to static HTML (SEO)
+        run: node scripts/prerender.mjs dist/site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/site

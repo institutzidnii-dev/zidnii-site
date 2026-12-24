@@ -8,7 +8,7 @@ import FloatingWhatsAppButton from '@/components/FloatingWhatsAppButton';
 import { useLanguage } from '@/context/LanguageContext.jsx';
 
 const CoursesPage = () => {
-  const { t } = useLanguage();
+  const { t, currentLanguage } = useLanguage();
   
   const courses = [
     {
@@ -51,9 +51,27 @@ const CoursesPage = () => {
   return (
     <>
       <Helmet>
-        <title>{t('coursespage_title')} - Institut ZIDNII</title>
+        <title>{t('meta_courses_title')}</title>
         <meta name="description" content={t('meta_courses_desc')} />
         <link rel="canonical" href="https://zidnii.com/courses/" />
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'ItemList',
+          itemListElement: courses.map((c, i) => ({
+            '@type': 'ListItem',
+            position: i + 1,
+            item: {
+              '@type': 'Course',
+              name: c.title,
+              description: c.description,
+              inLanguage: currentLanguage,
+              url: 'https://zidnii.com/courses/',
+              provider: { '@type': 'EducationalOrganization', name: 'Institut ZIDNII', sameAs: 'https://zidnii.com/' },
+              offers: { '@type': 'Offer', category: 'Paid' },
+              hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'Online' },
+            },
+          })),
+        })}</script>
       </Helmet>
 
       <div className="min-h-screen flex flex-col">

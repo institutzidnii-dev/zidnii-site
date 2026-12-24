@@ -1,6 +1,7 @@
 import { ar } from './translations_ar.js';
 export const translations = {
   fr: {
+    meta_courses_title: "Cours d'arabe, de tajwid et de Coran en ligne - Institut ZIDNII",
     nav_home: 'Accueil',
     nav_courses: 'Nos cours',
     nav_about: 'À propos',
@@ -8,9 +9,9 @@ export const translations = {
     nav_register: 'Inscription',
     nav_blog: 'Blog',
     
-    meta_home_title: "Institut ZIDNII - Apprenez l'arabe et le Coran en ligne",
-    meta_home_desc: "Cours d'arabe et de Coran en ligne avec des professeurs qualifiés.",
-    meta_courses_desc: "Découvrez nos cours d'arabe et de Coran en ligne.",
+    meta_home_title: "Cours d'arabe et de Coran en ligne | Institut ZIDNII",
+    meta_home_desc: "Cours particuliers d'arabe, de tajwid et de mémorisation du Coran en ligne, pour enfants et adultes, avec des professeurs qualifiés. Cours d'essai gratuit.",
+    meta_courses_desc: "Nos programmes en ligne : arabe débutant et intermédiaire, tajwid, mémorisation du Coran et cours pour enfants de 6 à 14 ans. Cours individuels, horaires flexibles.",
     
     homepage_hero_title: "Apprenez l'arabe et le Coran avec des",
     homepage_hero_highlight: "professeurs qualifiés",
@@ -157,6 +158,7 @@ export const translations = {
     social_whatsapp_title: "Discuter avec nous sur WhatsApp"
   },
   en: {
+    meta_courses_title: "Online Arabic, Tajweed and Quran courses - ZIDNII Institute",
     nav_home: 'Home',
     nav_courses: 'Courses',
     nav_about: 'About',
@@ -313,6 +315,7 @@ export const translations = {
     social_whatsapp_title: "Chat with us on WhatsApp"
   },
   ru: {
+    meta_courses_title: "Онлайн-курсы арабского языка, таджвида и Корана - Институт ZIDNII",
     nav_home: 'Главная', nav_courses: 'Курсы', nav_about: 'О нас', nav_contact: 'Контакты', nav_register: 'Регистрация', nav_blog: 'Блог',
     meta_home_title: "Институт ZIDNII - Изучайте арабский и Коран онлайн", meta_home_desc: "Онлайн курсы арабского и Корана с квалифицированными учителями.", meta_courses_desc: "Откройте для себя наши онлайн курсы арабского и Корана.",
     homepage_hero_title: "Изучайте арабский и Коран с", homepage_hero_highlight: "квалифицированными учителями", homepage_hero_desc: "Индивидуальные занятия для всех уровней.", homepage_hero_btn: "Записаться на пробный урок",
@@ -344,6 +347,7 @@ export const translations = {
     social_telegram_aria: "Присоединяйтесь к нашему Telegram", social_telegram_title: "Присоединяйтесь к нашему Telegram", social_whatsapp_aria: "Свяжитесь с нами в WhatsApp", social_whatsapp_title: "Напишите нам в WhatsApp"
   },
   es: {
+    meta_courses_title: "Cursos en línea de árabe, tajwid y Corán - Instituto ZIDNII",
     nav_home: 'Inicio', nav_courses: 'Cursos', nav_about: 'Nosotros', nav_contact: 'Contacto', nav_register: 'Registro', nav_blog: 'Blog',
     meta_home_title: "Instituto ZIDNII - Aprende árabe y Corán en línea", meta_home_desc: "Cursos de árabe y Corán en línea con profesores cualificados.", meta_courses_desc: "Descubre nuestros cursos de árabe y Corán en línea.",
     homepage_hero_title: "Aprende árabe y el Corán con", homepage_hero_highlight: "profesores cualificados", homepage_hero_desc: "Cursos individuales personalizados para todos los niveles.", homepage_hero_btn: "Reservar clase de prueba",
@@ -375,6 +379,7 @@ export const translations = {
     social_telegram_aria: "Únete a nuestro canal de Telegram", social_telegram_title: "Únete a nuestro canal de Telegram", social_whatsapp_aria: "Contáctanos en WhatsApp", social_whatsapp_title: "Chatea con nosotros en WhatsApp"
   },
   de: {
+    meta_courses_title: "Online-Kurse für Arabisch, Tajwid und Koran - Institut ZIDNII",
     nav_home: 'Startseite', nav_courses: 'Kurse', nav_about: 'Über uns', nav_contact: 'Kontakt', nav_register: 'Registrieren', nav_blog: 'Blog',
     meta_home_title: "ZIDNII Institut - Arabisch und Koran online lernen", meta_home_desc: "Online-Arabisch- und Korankurse mit qualifizierten Lehrern.", meta_courses_desc: "Entdecken Sie unsere Online-Arabisch- und Korankurse.",
     homepage_hero_title: "Lernen Sie Arabisch und den Koran mit", homepage_hero_highlight: "qualifizierten Lehrern", homepage_hero_desc: "Personalisierte Einzelkurse für alle Niveaus.", homepage_hero_btn: "Probestunde buchen",
@@ -406,6 +411,7 @@ export const translations = {
     social_telegram_aria: "Treten Sie unserem Telegram-Kanal bei", social_telegram_title: "Treten Sie unserem Telegram-Kanal bei", social_whatsapp_aria: "Kontaktieren Sie uns auf WhatsApp", social_whatsapp_title: "Chatten Sie mit uns auf WhatsApp"
   },
   uz: {
+    meta_courses_title: "Arab tili, tajvid va Qur’on onlayn kurslari - ZIDNII instituti",
     nav_home: 'Asosiy', nav_courses: 'Kurslar', nav_about: 'Biz haqimizda', nav_contact: 'Aloqa', nav_register: "Ro'yxatdan o'tish", nav_blog: 'Blog',
     meta_home_title: "ZIDNII instituti - Arab tili va Qur'onni onlayn o'rganing", meta_home_desc: "Malakali ustozlar bilan onlayn arab tili va Qur'on kurslari.", meta_courses_desc: "Bizning onlayn arab tili va Qur'on kurslarimizni kashf eting.",
     homepage_hero_title: "Arab tili va Qur'onni", homepage_hero_highlight: "malakali ustozlar bilan o'rganing", homepage_hero_desc: "Barcha darajalar uchun yakkama-yakka darslar.", homepage_hero_btn: "Sinov darsiga yozilish",

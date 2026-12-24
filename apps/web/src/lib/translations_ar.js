@@ -1,4 +1,5 @@
 export const ar = {
+  meta_courses_title: 'دورات العربية والتجويد والقرآن عبر الإنترنت - معهد زدني',
   nav_home: 'الرئيسية', nav_courses: 'دوراتنا', nav_about: 'من نحن', nav_contact: 'اتصل بنا', nav_register: 'التسجيل', nav_blog: 'المدونة',
   meta_home_title: 'معهد زدني - تعلّم العربية والقرآن عبر الإنترنت',
   meta_home_desc: 'دروس العربية والقرآن عبر الإنترنت مع معلمين مؤهلين.',
