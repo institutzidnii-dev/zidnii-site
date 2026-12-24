@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Phone, MapPin, Instagram, Youtube, Send } from 'lucide-react';
+import { Mail, Phone, MapPin, Instagram, Youtube } from 'lucide-react';
+import BrandIcon from '@/components/BrandIcon.jsx';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { toast } from 'sonner';
@@ -116,8 +117,8 @@ const Footer = () => {
               <Youtube className="w-5 h-5" />
             </a>
             <a href="https://t.me/zidniicours" target="_blank" rel="noopener noreferrer" 
-               className="w-10 h-10 rounded-full bg-telegram text-white flex items-center justify-center social-icon-hover" aria-label={t('social_telegram_aria')} title={t('social_telegram_title')}>
-              <Send className="w-5 h-5 -ml-0.5 mt-0.5" />
+               className="w-10 h-10 rounded-full bg-white text-telegram flex items-center justify-center social-icon-hover" aria-label={t('social_telegram_aria')} title={t('social_telegram_title')}>
+              <BrandIcon name="telegram" className="w-full h-full" />
             </a>
           </div>
 
