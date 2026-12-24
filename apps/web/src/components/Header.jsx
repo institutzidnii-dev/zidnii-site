@@ -14,11 +14,12 @@ const Header = () => {
   const navLinks = [
     { path: '/', label: t('nav_home') },
     { path: '/courses', label: t('nav_courses') },
+    { path: '/blog', label: t('nav_blog') },
     { path: '/about', label: t('nav_about') },
     { path: '/contact', label: t('nav_contact') },
   ];
 
-  const isActive = (path) => location.pathname === path;
+  const isActive = (path) => location.pathname.replace(/\/$/, '') === path || (path !== '/' && location.pathname.startsWith(path + '/')) || (path === '/' && location.pathname === '/');
 
   return (
     <header className="sticky top-0 z-40 bg-white backdrop-blur-sm border-b-2 border-primary shadow-sm">

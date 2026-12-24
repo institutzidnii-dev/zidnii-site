@@ -57,6 +57,7 @@ const Footer = () => {
               <Link to="/" className="block text-white/70 hover:text-primary transition-colors font-medium">{t('nav_home')}</Link>
               <Link to="/courses" className="block text-white/70 hover:text-primary transition-colors font-medium">{t('nav_courses')}</Link>
               <Link to="/about" className="block text-white/70 hover:text-primary transition-colors font-medium">{t('nav_about')}</Link>
+              <Link to="/blog" className="block text-white/70 hover:text-primary transition-colors font-medium">{t('nav_blog')}</Link>
               <Link to="/contact" className="block text-white/70 hover:text-primary transition-colors font-medium">{t('nav_contact')}</Link>
             </nav>
           </div>

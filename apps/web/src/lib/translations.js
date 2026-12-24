@@ -7,7 +7,7 @@ export const translations = {
     nav_about: 'À propos',
     nav_contact: 'Contact',
     nav_register: 'Inscription',
-    nav_blog: 'Blog',
+    nav_blog: 'Articles',
     
     meta_home_title: "Cours d'arabe et de Coran en ligne | Institut ZIDNII",
     meta_home_desc: "Cours particuliers d'arabe, de tajwid et de mémorisation du Coran en ligne, pour enfants et adultes, avec des professeurs qualifiés. Cours d'essai gratuit.",

@@ -8,6 +8,8 @@ import CoursesPage from './pages/CoursesPage';
 import AboutPage from './pages/AboutPage';
 import ContactPage from './pages/ContactPage';
 import RegisterPage from './pages/RegisterPage';
+import BlogPage from './pages/BlogPage';
+import ArticlePage from './pages/ArticlePage';
 import { LanguageProvider } from '@/context/LanguageContext.jsx';
 
 function App() {
@@ -23,6 +25,8 @@ function App() {
           <Route path="/about" element={<AboutPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/register" element={<RegisterPage />} />
+          <Route path="/blog" element={<BlogPage />} />
+          <Route path="/blog/:slug" element={<ArticlePage />} />
         </Routes>
         <Toaster />
       </Router>
